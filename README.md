@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Brihan File Organizer
 
 A safe, cross-platform command-line tool for organizing files into folders
@@ -20,3 +21,6 @@ Install with pipx:
 
 ```bash
 pipx install brihan-file-organizer
+=======
+# file_organizer_cli_tool
+>>>>>>> 4267ddbff976fb5530654e1af3b3d4a415a84753
